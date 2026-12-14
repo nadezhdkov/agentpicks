@@ -1,0 +1,44 @@
+name: Suggest an entry
+description: Propose a skill, plugin, MCP server or tool for the catalog.
+labels: ["submission"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Upstream repository and path
+      placeholder: https://github.com/owner/repo/tree/main/skills/example
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [skill, plugin, marketplace, mcp-server, agent, hook, command, tool]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it worth using?
+      description: In your own words. What does it do better than the alternatives?
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License (as found in that directory)
+  - type: textarea
+    id: agents
+    attributes:
+      label: Agents you tried it with, and how
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: What it can do on a machine
+      description: Shell commands, network access, file writes, credentials, hooks.
+  - type: checkboxes
+    id: self
+    attributes:
+      label: Disclosure
+      options:
+        - label: I am the author or a maintainer of this entry
