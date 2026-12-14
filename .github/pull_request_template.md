@@ -8,7 +8,7 @@
 
 ## How it was verified
 
-- [ ] `make verify` passes (from M1)
+- [ ] `make verify` passes
 - [ ] For entries: license read in the upstream directory, scripts/hooks read, compatibility claims backed
 
 ## Decisions

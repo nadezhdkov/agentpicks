@@ -23,7 +23,7 @@ Milestones are in [CHARTER.md](../CHARTER.md), section 5. Status:
 
 | # | Pull request | Notes |
 |---|---|---|
-| 1 | Entry JSON Schema + validator + `make verify` + CI | Python standard library + one schema library, to be approved ([ADR 0004](decisions/0004-catalog-layout-and-entry-record.md)) |
+| 1 | Entry JSON Schema + validator + `make verify` + CI | **done in code** (2026-12-14): `schemas/entry.schema.json`, `scripts/validate.py` (schema, folder, file name, licence allowlist, review consistency, duplicates), 15 tests, CI. Libraries approved by the owner: `jsonschema`, `PyYAML` ([ADR 0004](decisions/0004-catalog-layout-and-entry-record.md)) |
 | 2 | First 20 entries: the official sources | `anthropics/skills`, `anthropics/claude-plugins-official`, `openai/plugins`, MCP reference servers |
 | 3 | Generated README category pages and `dist/catalog.json` | |
 | 4 | Next 40 entries: community picks | superpowers, vercel-labs, wshobson, github/awesome-copilot, MCP servers, tools |
