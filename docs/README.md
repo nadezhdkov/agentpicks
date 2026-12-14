@@ -9,6 +9,6 @@ For what is built, the [roadmap](roadmap.md) is the source.
 | [Roadmap](roadmap.md) | kept up to date; M0 in progress |
 | [Architecture overview](architecture/overview.md): layout, entry record, build | proposed |
 | [Curation policy](curation/policy.md): inclusion, scoring, licenses, freshness | proposed |
-| [Decisions](decisions/) (ADRs) | 0002 (name) accepted; 0003 (link first) accepted for its direction; 0001, 0004–0006 proposed |
+| [Decisions](decisions/) (ADRs) | 0002 (name), 0005 (MIT) accepted; 0003 (link first) accepted for its direction; 0001, 0004, 0006 proposed |
 | [Research: landscape](research/landscape.md), [naming](research/naming.md) | written (reference, not decisions) |
 | [Workflow](development/workflow.md) | proposed |

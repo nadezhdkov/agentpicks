@@ -16,7 +16,7 @@ Milestones are in [CHARTER.md](../CHARTER.md), section 5. Status:
 |---|---|---|
 | 1 | Survey of existing repositories, licenses and naming ([research/](research/)) | done (2026-12-14; with Codex, facts re-checked through the GitHub API) |
 | 2 | Name | done: AgentPicks, owner's choice ([ADR 0002](decisions/0002-name.md)) |
-| 3 | Charter, architecture, curation policy, ADRs 0001–0006 | written, waiting for the owner |
+| 3 | Charter, architecture, curation policy, ADRs 0001–0006 | ADRs 0002, 0003 and 0005 accepted by the owner; 0001, 0004, 0006 still proposed |
 | 4 | Repository on GitHub (`nadezhdkov/agentpicks`, public), `.agents/` rules, templates | done with this commit |
 
 ## M1 plan (draft)
@@ -27,6 +27,6 @@ Milestones are in [CHARTER.md](../CHARTER.md), section 5. Status:
 | 2 | First 20 entries: the official sources | `anthropics/skills`, `anthropics/claude-plugins-official`, `openai/plugins`, MCP reference servers |
 | 3 | Generated README category pages and `dist/catalog.json` | |
 | 4 | Next 40 entries: community picks | superpowers, vercel-labs, wshobson, github/awesome-copilot, MCP servers, tools |
-| 5 | Submission flow opened (if the owner decides so, charter §6) | |
+| 5 | Submission flow open to outside suggestions (decided 2026-12-14, charter §6) | the issue form exists in `.github/ISSUE_TEMPLATE/submission.yml`; entries still go through the policy and the owner merges |
 
 Exit: 60 reviewed entries, each with license, capabilities and compatibility filled in honestly, and `make verify` green.

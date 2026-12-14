@@ -54,7 +54,7 @@ hooks or scripts will do. AgentPicks trades size for that information.
 | Survey of existing repositories and licenses | written ([docs/research/](docs/research/)) |
 | Name | chosen: AgentPicks ([ADR 0002](docs/decisions/0002-name.md)) |
 | Link-first, copy only permissive licenses | accepted ([ADR 0003](docs/decisions/0003-link-first-selective-vendoring.md)) |
-| Charter, architecture, other decisions | proposed |
+| Charter, architecture, other decisions | proposed; MIT license accepted ([ADR 0005](docs/decisions/0005-license.md)); suggestions from others welcome from M1 ([CONTRIBUTING](CONTRIBUTING.md)) |
 | Curation policy and entry schema | proposed ([policy](docs/curation/policy.md)) |
 | Catalog, validator, marketplace | not started ([roadmap](docs/roadmap.md)) |
 

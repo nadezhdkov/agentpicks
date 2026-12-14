@@ -1,6 +1,6 @@
 # 0005: MIT for our own material
 
-Status: proposed (2026-12-14).
+Status: accepted (owner, 2026-12-14).
 
 ## Context
 

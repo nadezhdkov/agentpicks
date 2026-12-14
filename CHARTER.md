@@ -1,7 +1,7 @@
 # Charter (draft 1)
 
 Name: **AgentPicks**, chosen by the owner on 2026-12-14 from names proposed in the research
-([ADR 0002](docs/decisions/0002-name.md)). Status: proposed.
+([ADR 0002](docs/decisions/0002-name.md)). Status: accepted for the direction; details in the ADRs.
 
 ## 1. Vision
 
@@ -55,5 +55,5 @@ developer tools whose main purpose is extending a coding agent.
 
 ## 6. Open questions
 
-1. A GitHub organization (`agentpicks`) instead of the owner's account, once the project has outside contributors?
-2. Accept outside submissions from M1, or only after the policy has been tried on the first 60 entries?
+1. ~~A GitHub organization~~ **Decided 2026-12-14: no organization for now**; the repository stays on the owner's account.
+2. ~~Accept outside submissions~~ **Decided 2026-12-14: yes, from M1**, under the same curation policy; the owner merges every entry.
