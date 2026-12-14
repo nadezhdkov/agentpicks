@@ -1,6 +1,6 @@
 # Architecture overview
 
-Status: proposed ([ADR 0004](../decisions/0004-catalog-layout-and-entry-record.md)). Nothing below exists yet except docs.
+Status: the record and the validator exist (M1 #1); pages, marketplace and `dist/` are not built yet ([ADR 0004](../decisions/0004-catalog-layout-and-entry-record.md)).
 
 ## Layout (target for M2)
 
@@ -74,5 +74,6 @@ upstream change never reaches users without a review.
 
 ## Tooling
 
-Python 3 standard library plus one JSON Schema library, to be approved in M1 #1. CI runs on pull requests with read-only
-permissions and never executes contributed scripts.
+Python 3 with `jsonschema` and `PyYAML`, pinned in `requirements.txt` (approved by the owner, 2026-12-14). CI
+(`.github/workflows/ci.yml`) runs `scripts/validate.py` and the tests with read-only permissions; it never runs
+contributed code.
